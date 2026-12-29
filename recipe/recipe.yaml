@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.66b3"
+  version: "0.67b0"
 
 package:
   name: opentelemetry-instrumentation-aiokafka
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opentelemetry-instrumentation-aiokafka/opentelemetry_instrumentation_aiokafka-${{ version }}.tar.gz
-  sha256: dad8fca39f36e15eb3d472fc791f9737bbb019bd3bc0405506be06254a1ba3e6
+  sha256: d6b048e45c3a500c93b6fe2c8f3dd1095fcbea796a2670979851e1b5f9beaf57
 
 build:
   number: 0
